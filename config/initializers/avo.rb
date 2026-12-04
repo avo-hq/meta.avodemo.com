@@ -11,7 +11,8 @@ Avo.configure do |config|
   # config.mount_avo_engines = true
 
   # Where should the user be redirected when visiting the `/avo` url
-  # config.home_path = nil
+  # Without this, /avo redirects to the alphabetically first resource, avo-meta's hidden schema entries, which 500s.
+  config.home_path = "/avo/resources/posts"
 
   ## == Licensing ==
   # config.license_key = ENV['AVO_LICENSE_KEY']
